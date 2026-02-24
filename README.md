@@ -1,43 +1,81 @@
-# Hi 👋, I'm Megha H
 
-### 🔭 I’m currently working on
-- 🌦 Real-Time Weather App (Python + Streamlit + OpenWeatherMap API)  
-- 💻 Web projects: HTML, CSS, JavaScript, PHP  
+👋 Hi, I'm Megha H
+🌐 Web Development Enthusiast | 💻 Python Developer | 🎨 UI/UX Designer
 
-### 🌱 I’m currently learning
-- 📚 Advanced Python & Data Structures  
-- 🔗 Backend Development  
+I am a passionate developer focused on building scalable, user-friendly web applications and solving real-world problems through clean code and thoughtful design.
+My interests lie in full-stack development, backend systems, and intuitive UI/UX experiences, combining technical functionality with modern design principles.
 
-### 👯 I’m looking to collaborate on
-- 🤝 Open-source Python and web development projects  
-- 🌐 Internship projects related to real-time apps or web apps  
+🚀 About Me
 
-### 💬 Ask me about
-- 🐍 Python | 🌐 Web Development | 🧩 Problem Solving  
+💡 Passionate about Web Development & Software Engineering
+🧩 Strong interest in problem solving and DSA
+🎯 Focused on building practical, real-world applications
+🎨 Designing interfaces that balance usability and aesthetics
+🌱 Continuously learning modern development technologies
 
-### 📫 How to reach me
-- 📧 Email: [hmeghu827@gmail.com](mailto:hmeghu827@gmail.com)  
-- 🔗 LinkedIn: [Megha A H](https://www.linkedin.com/in/megha-a-h-8262b5376)  
-- 🐙 GitHub: [MeghaH12](https://github.com/MeghaH12)  
+🔭 Current Projects
 
-### 📄 Know about my experiences
-- 🚀 Developed Interactive Projects: Online Complaint Management System  
-- 🛠 Built Mini-Projects for Full-Stack Web Development  
-- 💡 Hands-on experience with Python, HTML, CSS, PHP, and Databases  
+🩺 Medical Report Analyzer & Translator
+AI-assisted system that analyzes medical reports, translates them into multiple languages, and provides speech output with simplified explanations.
 
-### 🐱 Fun fact
-- 🎯 Passionate about coding challenges and learning new tech  
-- 🌟 Always exploring ways to improve my skills  
+🌦 Real-Time Weather Application
+Built using Python, Streamlit, and REST APIs to display live weather data with an interactive interface.
 
----
+💻 Web Development & UI/UX Projects
+Developing responsive and user-centered web applications.
 
-### 📊 GitHub Stats
-![Megha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MeghaH12&show_icons=true&theme=radical)
+🌱 Currently Learning
+📚 Data Structures & Algorithms (DSA)
+🐍 Advanced Python Programming
+🔗 Database (MYSQL)
 
----
+🤝 Open to Collaborate On
+Open-source Web Development projects
+Python-based applications
+UI/UX design collaborations
+Real-world problem-solving applications
 
-### 🛠 Skills
-![Python](https://img.shields.io/badge/-Python-333?style=flat-square&logo=python) 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5) 
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3) 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript) 
+🛠 Tech Stack
+👩‍💻 Programming & Databases
+Python
+SQL
+C
+
+Database Design & Queries
+
+🌐 Web Development
+HTML
+CSS
+Responsive Web Design
+
+
+🎨 Design
+UI/UX Design
+User-Centered Design Principles
+Wireframing & Layout Design
+
+🚀 Featured Project
+🩺 Medical Report Analyzer & Translator
+A smart application designed to improve patient understanding of medical documents.
+
+Key Features
+
+📄 Medical report analysis
+🌍 Multi-language translation (Kannada, Telugu, Spanish)
+🔊 Text-to-speech conversion
+🧠 Simplified medical explanations
+
+📈 GitHub Stats
+🔥 GitHub Streak
+
+📫 Connect With Me
+
+📧 Email: hmeghu827@gmail.com
+🔗 LinkedIn: https://www.linkedin.com/in/megha-a-h-8262b5376
+🐙 GitHub: https://github.com/MeghaH12
+
+⚡ Fun Facts
+
+🎯 I enjoy solving coding challenges and improving logic skills
+🌟 Always exploring new technologies
+🚀 Passionate about building impactful software solutions
