@@ -71,7 +71,9 @@ Key Features
 📫 Connect With Me
 
 📧 Email: hmeghu827@gmail.com
+
 🔗 LinkedIn: https://www.linkedin.com/in/megha-a-h-8262b5376
+
 🐙 GitHub: https://github.com/MeghaH12
 
 ⚡ Fun Facts
